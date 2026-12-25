@@ -8,46 +8,46 @@
   </a>  
 </div>
 <p align="left">
- I am a <b>Data Analyst</b> with <b>7 years of experience</b> turning complex data into clear, actionable insights — and currently expanding into <b>Data Engineering</b>. My journey spans roles as a Business Analyst at Quarzard Global Limited and a Data Analyst in Emergency Communication Center, where I specialized in driving data-informed decisions that improve operations and business outcomes. I work across the full analytics stack — from data cleaning and transformation to interactive dashboards and predictive modelling — using <b>Excel</b>, <b>Power BI</b>, <b>SQL</b>, <b>Python</b>, and modern data platforms. Now deepening my skills in data pipelines, transformation frameworks, and automation to build reliable, scalable data systems. Let's collaborate to turn your data into decisions that move the needle.
+I am a <b>Data Engineer</b> with a strong foundation in <b>Data Analytics and Business Intelligence</b>, experienced in transforming raw data into reliable, analytics-ready assets that drive business decisions. I build and manage end-to-end data pipelines, automate workflows, and develop scalable data solutions using  <b>Python, SQL, PostgreSQL, BigQuery, dbt, Apache Airflow, Docker, and AWS</b>. My technical toolkit also includes <b>Git, GitHub, GitHub Actions, Linux (WSL), DuckDB, Power BI, and Excel</b>, enabling me to work across data ingestion, transformation, orchestration, version control, and deployment workflows. With a business-oriented mindset and analytical background, I focus on building efficient, maintainable, and reliable data systems that bridge the gap between raw data and actionable business intelligence. I am passionate about engineering data solutions that make data accessible, trustworthy, and valuable.
 </p>
 
-##  My Skills
+## My Skills
 
-### Data Analysis & Visualization
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+### Data Engineering, Orchestration & Transformation
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+### Cloud Platforms & Data Warehousing
+![Google BigQuery](https://img.shields.io/badge/Google_BigQuery-669DF6?style=for-the-badge&logo=google-bigquery&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 ### Databases & Query Languages
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Google BigQuery](https://img.shields.io/badge/Google_BigQuery-669DF6?style=for-the-badge&logo=google-bigquery&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Programming & Version Control
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### DevOps, CI/CD & Environments
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### Tools & Platforms
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 
+### Data Analysis & Visualization
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Google Looker Studio](https://img.shields.io/badge/Google%20Looker%20Studio-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ---
 
 ## Certifications
 
 ![IBM Data Analyst](https://img.shields.io/badge/IBM-Data_Analyst-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
 ![IBM Data Science](https://img.shields.io/badge/IBM-Data_Science-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-
----
-
-## Currently Learning
-
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI/CD-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
 
 
